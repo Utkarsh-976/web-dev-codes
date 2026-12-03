@@ -4,23 +4,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS</title>
+    <title>CSS Selectors</title>
 
     <style>
-        div,span{
-            color: red;
-            background: yellow;
+        /* Element Selector */
+        div {
+            /* background-color: pink; */
+        }
+
+        /* class Selector */
+        .red {
+            background-color: pink;
+        }
+        /* Id Selector */
+        #yellow {
+            background-color: yellow;
+        }
+
+        /* child Selector */
+        div>p {
+            background-color: fuchsia;
+            color: blue;
+        }
+
+        /* Decendent Selector */
+        div p {
+            background-color: fuchsia;
+            color: blue;
+        }
+
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* pseudo Selector */
+        a:visited{
+            color: greenyellow;
+        }
+
+        a:link{
+            color: blueviolet;
+        }
+
+        a:active{
+            background-color: red;
+        }
+
+        a:hover{
+            background-color: skyblue;
+        }
+
+        p:first-child{
+            background-color: rgb(151, 93, 7);
         }
     </style>
+
 </head>
 
 <body>
-    <div>
-        hello
+    <div class="one">
+        <p>first child</p>
+        <p>second child</p>
     </div>
-    <span>
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet, neque!
-    </span>
+
+    <div class="red">
+        I am a Div
+        <article>
+            <p>i am para inside div</p>
+        </article>
+    </div>
+
+    <div id="yellow">
+        I am another Div        
+    </div>
+
+    <a href="https://google.com">Go to Google</a>
+    <a href="https://facebook.com">Go to Facebook</a>
 </body>
 
 </html>
